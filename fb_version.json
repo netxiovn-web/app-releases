@@ -1,8 +1,8 @@
 {
   "app_name": "Facebook Fanpage BM Manager",
-  "version": "1.3.0",
-  "release_date": "2026-11-23",
-  "changelog": "Nâng cấp chạy hàng loạt và lưu lại lịch sử chạy",
-  "download_url": "https://github.com/netxiovn-web/app-releases/releases/download/fb-v1.3.0/update.zip",
+  "version": "1.4.0",
+  "release_date": "2026-12-05",
+  "changelog": "NÂNG CẤP v1.4.0\n- Thêm nút lựa chọn khai báo Nội dung AI (tự gắn nhãn AI khi upload)\n- Hỗ trợ đăng Video Reels qua API mới của Facebook\n- Thêm bảng nhập & tự động lưu nội dung Comment cho các lần chạy sau",
+  "download_url": "https://github.com/netxiovn-web/app-releases/releases/download/fb-v1.4.0/update.zip",
   "mandatory": false
 }
